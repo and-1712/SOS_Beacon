@@ -22,6 +22,7 @@ The project uses non-blocking timing with the `millis()` function, allowing the 
 - Jumper wires
 - Wokwi Arduino Simulator
 - Mini breadboard.
+- Resistor
 
 ## Operating Modes
 
