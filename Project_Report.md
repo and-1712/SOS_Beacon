@@ -11,8 +11,8 @@ B260273EE
 **Branch**: 
 Electrical and Electronics Engineering (EEE)
 ## Project links:
-**GitHub Repository:** 
-**Demo Video:**
+**GitHub Repository:** https://github.com/and-1712/SOS_Beacon
+**Demo Video:** https://youtu.be/fdTzFJ38mqA
 ## 1. Aim
 
 To design and simulate an Arduino-based SOS beacon using an LED and a push button. The system generates a repeating SOS signal in Morse code and allows the user to switch between four operating modes: SOS, slow blinking, fast blinking, and OFF.
