@@ -65,7 +65,7 @@ The `millis()` function is used to control LED timing without stopping the execu
 
 This allows the Arduino to monitor the push button continuously while generating the required LED patterns.
 ## 4. Circuit Connections
-This is the image of the circuit:
+
 ![SOS Beacon Circuit Diagram](Circuit%20diagram.png)
 
 The circuit consists of an Arduino Uno, an LED, a 220 Ω current-limiting resistor, and a push button. A mini breadboard is used to mount the LED and resistor, while jumper wires are used to connect the components to the Arduino.
