@@ -179,6 +179,16 @@ A separate variable, `lastMode`, is used to detect when the operating mode chang
 This ensures that the newly selected mode starts from its initial state.
 
 ### 5.6 Main Loop
+The loop() function continuously performs three main operations:
+
+Calls the button debouncing function to check for a valid button press.
+
+Detects changes in the operating mode and resets the required variables.
+
+Executes the LED control function corresponding to the currently selected mode.
+
+Since the program uses non-blocking timing, button monitoring and LED control can continue without one operation unnecessarily stopping the other.
+
 ## 6. Challenges Faced and Solutions
 
 ### 6.1 Implementing Button Debouncing Using `millis()`
