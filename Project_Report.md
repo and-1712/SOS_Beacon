@@ -1,5 +1,18 @@
 # SOS Beacon – Project Report
+Submitted as part of 
+GDSC Hardware – Embedded Systems Domain Induction
 
+**Submitted by:** 
+Anand Manu
+
+**Roll Number**: 
+B260273EE
+
+**Branch**: 
+Electrical and Electronics Engineering (EEE)
+## Project links:
+**GitHub Repository:** 
+**Demo Video:**
 ## 1. Aim
 
 To design and simulate an Arduino-based SOS beacon using an LED and a push button. The system generates a repeating SOS signal in Morse code and allows the user to switch between four operating modes: SOS, slow blinking, fast blinking, and OFF.
